@@ -809,6 +809,90 @@
       "viewUniques": 0,
       "clones": 8,
       "cloneUniques": 2
+    },
+    "2026-12-14": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 2,
+      "cloneUniques": 2
+    },
+    "2026-12-15": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 4,
+      "cloneUniques": 4
+    },
+    "2026-12-16": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 4,
+      "cloneUniques": 3
+    },
+    "2026-12-17": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 3,
+      "cloneUniques": 2
+    },
+    "2026-12-18": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 0,
+      "cloneUniques": 0
+    },
+    "2026-12-19": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 5,
+      "cloneUniques": 4
+    },
+    "2026-12-20": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 3,
+      "cloneUniques": 3
+    },
+    "2026-12-21": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 5,
+      "cloneUniques": 5
+    },
+    "2026-12-22": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 1,
+      "cloneUniques": 1
+    },
+    "2026-12-23": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 4,
+      "cloneUniques": 3
+    },
+    "2026-12-24": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 1,
+      "cloneUniques": 1
+    },
+    "2026-12-25": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 9,
+      "cloneUniques": 2
+    },
+    "2026-12-26": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 3,
+      "cloneUniques": 2
+    },
+    "2026-12-27": {
+      "views": 0,
+      "viewUniques": 0,
+      "clones": 0,
+      "cloneUniques": 0
     }
   },
   "snapshots": [
@@ -1190,6 +1274,22 @@
           "uniques": 1
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-28T20:27:34.590Z",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "views14d": {
+        "count": 0,
+        "uniques": 0
+      },
+      "clones14d": {
+        "count": 44,
+        "uniques": 30
+      },
+      "referrers": [],
+      "paths": []
     }
   ]
 }
